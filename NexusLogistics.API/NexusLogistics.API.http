@@ -1,0 +1,6 @@
+@NexusLogistics.API_HostAddress = http://localhost:5126
+
+GET {{NexusLogistics.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
