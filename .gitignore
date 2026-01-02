@@ -50,3 +50,5 @@ coverage/
 *.coverage
 *.coveragexml
 *.pdb
+diagram.excalidraw
+diagram.excalidraw:Zone.Identifier
